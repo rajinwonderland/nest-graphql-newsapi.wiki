@@ -1,3 +1,8 @@
+## Want to Contribute?
+Check out the [Contribution Guide](/rajinwonderland/nest-graphql-newsapi/.github/CODE_OF_CONDUCT.md)
+Feel free to remix, pr or etc.
+
+
 ## Have Questions?
 
 If anyone is looking for some support (i.e either an example, or an open-source project) feel free to reach out to me and I'll do my best to help!
