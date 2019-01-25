@@ -3,7 +3,7 @@ Demos listed below:
 
 ## GraphQL Playground Demo
 > Please note that this is using my own NewsAPI Key.
-<a href="https://bit.ly/2RPJ9DG" target="_blank">
+<a href="http://bit.ly/2Mw9Szs" target="_blank">
   <img src="https://rawcdn.githack.com/rajinwonderland/badgesauce/96c60b6b68d1c5b0c4486e65a563f588be8d8abe/PlaygroundBadge.svg" width="175px">
 </a>
 <br/><br/>
