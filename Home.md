@@ -20,12 +20,12 @@ Official [NestJS Documentation for use with GraphQL](https://docs.nestjs.com/gra
 Official [NestJS GraphQL example](https://github.com/nestjs/nest/tree/master/sample/12-graphql-apollo)
 
 ## Table of Contents
-- [Prerequisites](/Prerequisites)
-- [Demos](/Demos)
-- [Installation](/Installation)
-- [Starting the App](/Starting-the-App) _for local devlopment purposes_
-- [Built With](/Built-With)
-- [Top Headlines Query Example](/Top-Headlines-Example)
+- [Prerequisites](rajinwonderland/nest-graphql-newsapi/wiki/Prerequisites)
+- [Demos](rajinwonderland/nest-graphql-newsapi/wiki/Demos)
+- [Installation](rajinwonderland/nest-graphql-newsapi/wiki/Installation)
+- [Starting the App](rajinwonderland/nest-graphql-newsapi/wiki/Starting-the-App) _for local devlopment purposes_
+- [Built With](rajinwonderland/nest-graphql-newsapi/wiki/Built-With)
+- [Top Headlines Query Example](rajinwonderland/nest-graphql-newsapi/wiki/Top-Headlines-Example)
 
 
 
