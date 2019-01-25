@@ -27,6 +27,10 @@ Official [NestJS GraphQL example](https://github.com/nestjs/nest/tree/master/sam
 - [Built With](/rajinwonderland/nest-graphql-newsapi/wiki/Built-With)
 - [Top Headlines Query Example](/rajinwonderland/nest-graphql-newsapi/wiki/Top-Headlines-Example)
 
+## Contributors
+- [Contributing Guide](https://github.com/rajinwonderland/nest-graphql-newsapi/blob/master/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/rajinwonderland/nest-graphql-newsapi/blob/master/.github/CODE_OF_CONDUCT.md)
+- [Pull Request Template](https://github.com/rajinwonderland/nest-graphql-newsapi/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
 
 
 
