@@ -12,7 +12,7 @@ Demos listed below:
 > __Note__ in order to see the CodeSandbox with the Editor/Browser view, make sure you add a `/graphql` to the end of the endpoint.
 
 
- <a href="https://codesandbox.io/s/42nz8kzl14?autoresize=1&expanddevtools=1&hidenavigation=1&view=editor" target="_blank">
+ <a href="https://codesandbox.io/s/4r84973oj9?autoresize=1&expanddevtools=1&hidenavigation=1&view=editor" target="_blank">
     <img alt="Edit nest-graphql-example" src="https://codesandbox.io/static/img/play-codesandbox.svg" width="175px">
   </a>
 
